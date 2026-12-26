@@ -1,0 +1,103 @@
+(function () {
+  var root = document.documentElement;
+  var storedTheme = null;
+
+  try {
+    storedTheme = window.localStorage.getItem("eshab-resume-theme");
+  } catch (error) {
+    storedTheme = null;
+  }
+
+  if (storedTheme === "dark" || storedTheme === "light") {
+    root.setAttribute("data-theme", storedTheme);
+  } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+    root.setAttribute("data-theme", "dark");
+  }
+
+  function syncToggleLabel() {
+    var toggle = document.querySelector(".theme-toggle");
+    if (!toggle) {
+      return;
+    }
+    var isDark = root.getAttribute("data-theme") === "dark";
+    toggle.setAttribute("aria-label", isDark ? "Switch to light mode" : "Switch to dark mode");
+    toggle.setAttribute("aria-pressed", isDark ? "true" : "false");
+  }
+
+  function markActiveNav() {
+    var page = window.location.pathname.split("/").pop() || "index.html";
+    var links = document.querySelectorAll(".nav-links a");
+    links.forEach(function (link) {
+      var target = link.getAttribute("href");
+      if (target === page) {
+        link.classList.add("active");
+        link.setAttribute("aria-current", "page");
+      }
+    });
+  }
+
+  function setupReveal() {
+    var items = document.querySelectorAll(".reveal");
+    if (!("IntersectionObserver" in window)) {
+      items.forEach(function (item) {
+        item.classList.add("visible");
+      });
+      return;
+    }
+
+    var observer = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
+    );
+
+    items.forEach(function (item) {
+      observer.observe(item);
+    });
+  }
+
+  function setupStagger() {
+    var groups = document.querySelectorAll("[data-stagger]");
+    groups.forEach(function (group) {
+      var children = group.querySelectorAll(".reveal");
+      children.forEach(function (child, index) {
+        child.style.setProperty("--delay", (index % 6) * 0.08 + "s");
+      });
+    });
+  }
+
+  function setupYear() {
+    var year = document.querySelector("[data-year]");
+    if (year) {
+      year.textContent = String(new Date().getFullYear());
+    }
+  }
+
+  document.addEventListener("DOMContentLoaded", function () {
+    var toggle = document.querySelector(".theme-toggle");
+    if (toggle) {
+      toggle.addEventListener("click", function () {
+        var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+        root.setAttribute("data-theme", next);
+        try {
+          window.localStorage.setItem("eshab-resume-theme", next);
+        } catch (error) {
+          return;
+        }
+        syncToggleLabel();
+      });
+    }
+
+    syncToggleLabel();
+    markActiveNav();
+    setupStagger();
+    setupReveal();
+    setupYear();
+  });
+})();
