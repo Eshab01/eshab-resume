@@ -87,6 +87,24 @@
     update();
   }
 
+  function setupBackToTop() {
+    var button = document.createElement("button");
+    button.className = "back-to-top";
+    button.type = "button";
+    button.setAttribute("aria-label", "Back to top");
+    button.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>';
+    document.body.appendChild(button);
+    function update() {
+      button.classList.toggle("show", window.scrollY > 560);
+    }
+    window.addEventListener("scroll", update, { passive: true });
+    button.addEventListener("click", function () {
+      var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
+    });
+    update();
+  }
+
   function setupYear() {
     var year = document.querySelector("[data-year]");
     if (year) {
@@ -115,5 +133,6 @@
     setupReveal();
     setupYear();
     setupScrollProgress();
+    setupBackToTop();
   });
 })();
