@@ -72,6 +72,21 @@
     });
   }
 
+  function setupScrollProgress() {
+    var bar = document.createElement("div");
+    bar.className = "scroll-progress";
+    bar.setAttribute("aria-hidden", "true");
+    document.body.appendChild(bar);
+    function update() {
+      var max = document.documentElement.scrollHeight - window.innerHeight;
+      var ratio = max > 0 ? window.scrollY / max : 0;
+      bar.style.width = Math.min(100, Math.max(0, ratio * 100)) + "%";
+    }
+    window.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    update();
+  }
+
   function setupYear() {
     var year = document.querySelector("[data-year]");
     if (year) {
@@ -99,5 +114,6 @@
     setupStagger();
     setupReveal();
     setupYear();
+    setupScrollProgress();
   });
 })();

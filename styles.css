@@ -77,6 +77,16 @@ button:focus-visible {
   margin: 0 auto;
 }
 
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 0;
+  background: var(--warm);
+  z-index: 60;
+}
+
 .site-nav {
   position: sticky;
   top: 0;
