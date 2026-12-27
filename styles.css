@@ -125,7 +125,9 @@ button:focus-visible {
 }
 
 .nav-links a {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
   padding: 8px 14px;
   border-radius: 999px;
   color: var(--ink-soft);
@@ -167,8 +169,8 @@ button:focus-visible {
 
 .theme-toggle {
   flex: none;
-  width: 42px;
-  height: 42px;
+  width: 44px;
+  height: 44px;
   border-radius: 50%;
   border: 1px solid var(--line);
   background: var(--surface);
@@ -909,6 +911,10 @@ footer .wrap {
 footer a {
   color: var(--ink-soft);
   font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 4px 2px;
 }
 
 footer a:hover {

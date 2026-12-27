@@ -2,26 +2,26 @@
 
 A backlog of small, meaningful improvements for this resume site. Each item is sized as one commit. A daily routine picks 5 to 10 items, implements them one commit at a time, and ticks them off here.
 
-Status: initial build done (five pages, shared CSS and JS, dark mode, print styles). Nothing below is done yet.
+Status: initial build done (five pages, shared CSS and JS, dark mode, print styles). First daily batch landed 2026-12-27: scroll progress, nav underline, back-to-top, favicon, social meta, Now section, 44px touch targets.
 
 ## Animations
 
 - [ ] Hero name letters animate in one by one with a staggered rise
 - [ ] Magnetic hover effect on the primary call-to-action buttons
-- [ ] Scroll progress bar at the top of every page
+- [x] Scroll progress bar at the top of every page
 - [ ] Parallax drift on the hero background blobs following the mouse, gently
-- [ ] Animated underline sweep on navigation links
+- [x] Animated underline sweep on navigation links
 - [ ] Card tilt effect on project cards following the cursor
 - [ ] Counter animation for highlight numbers when they scroll into view
 - [ ] Page transition fade and slide when moving between pages
 - [ ] Timeline line draws itself as the experience page scrolls
 - [ ] Skill chips pop in with a spring stagger on the skills page
 - [ ] Subtle grain or dot texture that fades in behind section headings
-- [ ] Back-to-top button that slides in after scrolling
+- [x] Back-to-top button that slides in after scrolling
 
 ## Sections
 
-- [ ] "Now" section on the home page: what I am building this month
+- [x] "Now" section on the home page: what I am building this month
 - [ ] Testimonials or kind-words section, only with real quotes and permission
 - [ ] Photo or illustrated avatar block in the hero
 - [ ] Featured project deep-dive page
@@ -34,8 +34,8 @@ Status: initial build done (five pages, shared CSS and JS, dark mode, print styl
 
 ## Polish
 
-- [ ] Favicon as an inline SVG data URI with the letter E
-- [ ] Open Graph and Twitter meta tags for link previews
+- [x] Favicon as an inline SVG data URI with the letter E
+- [x] Open Graph and Twitter meta tags for link previews
 - [ ] Custom 404 page in the same design language
 - [ ] Footer sitemap with all pages and a last-updated date
 - [ ] Print stylesheet pass: page breaks between major sections
@@ -51,7 +51,7 @@ Status: initial build done (five pages, shared CSS and JS, dark mode, print styl
 - [ ] Colour contrast audit against WCAG AA, fixes committed per component
 - [ ] Screen reader pass: heading order and landmark labels on all pages
 - [ ] Reduced-motion audit: every new animation gets a reduced variant
-- [ ] Touch targets at least 44px on all interactive elements
+- [x] Touch targets at least 44px on all interactive elements
 - [ ] Alt text and aria-hidden audit for decorative SVGs
 - [ ] Language attribute and meta description review per page
 - [ ] Keyboard focus order check on the contact cards
