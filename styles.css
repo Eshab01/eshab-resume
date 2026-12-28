@@ -932,6 +932,13 @@ html[data-theme="dark"] a.contact-card:hover .icon {
   overflow-wrap: anywhere;
 }
 
+.contact-note {
+  margin-top: 26px;
+  text-align: center;
+  color: var(--ink-soft);
+  font-size: 1rem;
+}
+
 .closing {
   text-align: center;
   padding: 84px 0 96px;
