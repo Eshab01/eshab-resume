@@ -144,6 +144,25 @@
     heading.classList.add("letters-ready");
   }
 
+  function setupMagneticButtons() {
+    var fine = window.matchMedia && window.matchMedia("(pointer: fine)").matches;
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!fine || reduce) {
+      return;
+    }
+    document.querySelectorAll(".btn-primary").forEach(function (button) {
+      button.addEventListener("pointermove", function (event) {
+        var rect = button.getBoundingClientRect();
+        var x = event.clientX - rect.left - rect.width / 2;
+        var y = event.clientY - rect.top - rect.height / 2;
+        button.style.transform = "translate(" + (x * 0.18).toFixed(1) + "px, " + (y * 0.32 - 2).toFixed(1) + "px)";
+      });
+      button.addEventListener("pointerleave", function () {
+        button.style.transform = "";
+      });
+    });
+  }
+
   function setupYear() {
     var year = document.querySelector("[data-year]");
     if (year) {
@@ -174,5 +193,6 @@
     setupYear();
     setupScrollProgress();
     setupBackToTop();
+    setupMagneticButtons();
   });
 })();
