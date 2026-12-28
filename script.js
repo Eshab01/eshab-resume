@@ -105,6 +105,45 @@
     update();
   }
 
+  function setupHeroLetters() {
+    var heading = document.querySelector(".hero h1");
+    if (!heading) {
+      return;
+    }
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduce) {
+      return;
+    }
+    heading.setAttribute("aria-label", heading.textContent.trim());
+    var index = 0;
+    function split(node) {
+      Array.prototype.slice.call(node.childNodes).forEach(function (child) {
+        if (child.nodeType === 3) {
+          var fragment = document.createDocumentFragment();
+          child.textContent.split("").forEach(function (letter) {
+            if (letter === " ") {
+              fragment.appendChild(document.createTextNode(" "));
+              return;
+            }
+            var span = document.createElement("span");
+            span.className = "hero-letter";
+            span.setAttribute("aria-hidden", "true");
+            span.style.setProperty("--letter-delay", index * 0.045 + "s");
+            span.textContent = letter;
+            fragment.appendChild(span);
+            index += 1;
+          });
+          node.replaceChild(fragment, child);
+        } else if (child.nodeType === 1) {
+          child.setAttribute("aria-hidden", "true");
+          split(child);
+        }
+      });
+    }
+    split(heading);
+    heading.classList.add("letters-ready");
+  }
+
   function setupYear() {
     var year = document.querySelector("[data-year]");
     if (year) {
@@ -128,6 +167,7 @@
     }
 
     syncToggleLabel();
+    setupHeroLetters();
     markActiveNav();
     setupStagger();
     setupReveal();
