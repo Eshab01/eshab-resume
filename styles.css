@@ -95,6 +95,32 @@ button:focus-visible {
   border-radius: 6px;
 }
 
+.explore-card:focus-visible,
+a.contact-card:focus-visible {
+  outline: 3px solid var(--warm);
+  outline-offset: 4px;
+  border-radius: var(--radius);
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lift);
+  border-color: var(--accent);
+}
+
+.explore-card:focus-visible .arrow {
+  background: var(--accent);
+  color: #fff;
+  transform: translateX(4px);
+}
+
+a.contact-card:focus-visible .icon {
+  transform: rotate(-6deg) scale(1.08);
+  background: var(--accent);
+  color: #fff;
+}
+
+html[data-theme="dark"] a.contact-card:focus-visible .icon {
+  color: #0b1512;
+}
+
 .wrap {
   width: min(1080px, 92%);
   margin: 0 auto;

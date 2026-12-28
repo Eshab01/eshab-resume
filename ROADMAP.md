@@ -2,12 +2,12 @@
 
 A backlog of small, meaningful improvements for this resume site. Each item is sized as one commit. A daily routine picks 5 to 10 items, implements them one commit at a time, and ticks them off here.
 
-Status: initial build done (five pages, shared CSS and JS, dark mode, print styles). First daily batch landed 2026-12-27: scroll progress, nav underline, back-to-top, favicon, social meta, Now section, 44px touch targets.
+Status: initial build done (five pages, shared CSS and JS, dark mode, print styles). First daily batch landed 2026-12-27: scroll progress, nav underline, back-to-top, favicon, social meta, Now section, 44px touch targets. Second batch 2026-12-28: hero letters, magnetic buttons, 404 page, scrollbar, typography, contact note, chip pop, focus rings.
 
 ## Animations
 
-- [ ] Hero name letters animate in one by one with a staggered rise
-- [ ] Magnetic hover effect on the primary call-to-action buttons
+- [x] Hero name letters animate in one by one with a staggered rise
+- [x] Magnetic hover effect on the primary call-to-action buttons
 - [x] Scroll progress bar at the top of every page
 - [ ] Parallax drift on the hero background blobs following the mouse, gently
 - [x] Animated underline sweep on navigation links
@@ -15,7 +15,7 @@ Status: initial build done (five pages, shared CSS and JS, dark mode, print styl
 - [ ] Counter animation for highlight numbers when they scroll into view
 - [ ] Page transition fade and slide when moving between pages
 - [ ] Timeline line draws itself as the experience page scrolls
-- [ ] Skill chips pop in with a spring stagger on the skills page
+- [x] Skill chips pop in with a spring stagger on the skills page
 - [ ] Subtle grain or dot texture that fades in behind section headings
 - [x] Back-to-top button that slides in after scrolling
 
@@ -36,12 +36,12 @@ Status: initial build done (five pages, shared CSS and JS, dark mode, print styl
 
 - [x] Favicon as an inline SVG data URI with the letter E
 - [x] Open Graph and Twitter meta tags for link previews
-- [ ] Custom 404 page in the same design language
+- [x] Custom 404 page in the same design language
 - [ ] Footer sitemap with all pages and a last-updated date
 - [ ] Print stylesheet pass: page breaks between major sections
-- [ ] Selection colour and scrollbar styling to match the palette
-- [ ] Consistent focus-visible rings on cards that are links
-- [ ] Typography pass: hyphenation and widow control on long paragraphs
+- [x] Selection colour and scrollbar styling to match the palette
+- [x] Consistent focus-visible rings on cards that are links
+- [x] Typography pass: hyphenation and widow control on long paragraphs
 - [ ] Dark mode colour audit for contrast on every component
 - [ ] Mobile navigation refinement for very small screens
 
@@ -63,6 +63,6 @@ Status: initial build done (five pages, shared CSS and JS, dark mode, print styl
 - [ ] Projects section refresh as the work evolves
 - [ ] Skills refresh as Kotlin moves from learning to working
 - [ ] Education detail: relevant coursework, only what is true
-- [ ] Contact page: response-time expectation in plain words
+- [x] Contact page: response-time expectation in plain words
 - [ ] Home intro rewrite once a year, or when the role changes
 - [ ] Add links to live project demos where they exist
