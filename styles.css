@@ -1344,9 +1344,29 @@ main:focus {
   .project-card,
   .skill-group,
   .edu-card,
-  .contact-card {
+  .contact-card,
+  .timeline-item {
     box-shadow: none;
     break-inside: avoid;
+  }
+
+  section.block,
+  .closing {
+    break-inside: avoid-page;
+  }
+
+  .section-head,
+  .page-head {
+    break-after: avoid;
+  }
+
+  .back-to-top,
+  .scroll-progress {
+    display: none !important;
+  }
+
+  .timeline::after {
+    transform: scaleY(1);
   }
 
   a {
