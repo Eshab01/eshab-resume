@@ -202,6 +202,27 @@
     });
   }
 
+  function setupTimelineDraw() {
+    var timeline = document.querySelector(".timeline");
+    if (!timeline) {
+      return;
+    }
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduce) {
+      timeline.style.setProperty("--timeline-progress", "1");
+      return;
+    }
+    function update() {
+      var rect = timeline.getBoundingClientRect();
+      var start = window.innerHeight * 0.82;
+      var progress = (start - rect.top) / Math.max(1, rect.height);
+      timeline.style.setProperty("--timeline-progress", String(Math.min(1, Math.max(0, progress))));
+    }
+    window.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    update();
+  }
+
   function setupYear() {
     var year = document.querySelector("[data-year]");
     if (year) {
@@ -235,5 +256,6 @@
     setupMagneticButtons();
     setupHeroParallax();
     setupCardTilt();
+    setupTimelineDraw();
   });
 })();

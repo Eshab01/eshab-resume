@@ -641,8 +641,21 @@ section.block.tight {
   top: 8px;
   bottom: 8px;
   width: 2px;
-  background: linear-gradient(var(--accent), var(--line));
+  background: var(--line);
   border-radius: 2px;
+}
+
+.timeline::after {
+  content: "";
+  position: absolute;
+  left: 9px;
+  top: 8px;
+  bottom: 8px;
+  width: 2px;
+  background: linear-gradient(var(--accent), var(--warm));
+  border-radius: 2px;
+  transform: scaleY(var(--timeline-progress, 0));
+  transform-origin: top;
 }
 
 .timeline-item {
