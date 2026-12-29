@@ -809,6 +809,15 @@ html[data-theme="dark"] .tag:hover {
   font-size: 0.99rem;
 }
 
+.project-card .learned {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px dashed var(--line);
+  color: var(--accent-deep);
+  font-size: 0.94rem;
+  font-style: italic;
+}
+
 .skill-groups {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
