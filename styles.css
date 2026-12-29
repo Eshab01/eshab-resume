@@ -902,6 +902,44 @@ html[data-theme="dark"] .chip:hover {
   opacity: 0.75;
 }
 
+.tools-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  list-style: none;
+}
+
+.tools-strip li {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 8px 18px 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  font-weight: 650;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.tools-strip li:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent);
+}
+
+.tool-mark {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--accent-deep);
+  font-family: var(--serif);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
 .edu-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
