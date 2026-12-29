@@ -183,6 +183,25 @@
     });
   }
 
+  function setupCardTilt() {
+    var fine = window.matchMedia && window.matchMedia("(pointer: fine)").matches;
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!fine || reduce) {
+      return;
+    }
+    document.querySelectorAll(".project-card").forEach(function (card) {
+      card.addEventListener("pointermove", function (event) {
+        var rect = card.getBoundingClientRect();
+        var x = (event.clientX - rect.left) / rect.width - 0.5;
+        var y = (event.clientY - rect.top) / rect.height - 0.5;
+        card.style.transform = "perspective(900px) rotateX(" + (-y * 5).toFixed(2) + "deg) rotateY(" + (x * 6).toFixed(2) + "deg) translateY(-5px)";
+      });
+      card.addEventListener("pointerleave", function () {
+        card.style.transform = "";
+      });
+    });
+  }
+
   function setupYear() {
     var year = document.querySelector("[data-year]");
     if (year) {
@@ -215,5 +234,6 @@
     setupBackToTop();
     setupMagneticButtons();
     setupHeroParallax();
+    setupCardTilt();
   });
 })();

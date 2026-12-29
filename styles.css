@@ -757,6 +757,11 @@ html[data-theme="dark"] .tag:hover {
   transition: transform 0.35s ease;
 }
 
+.project-card {
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
 .project-card:hover {
   transform: translateY(-5px);
   box-shadow: var(--shadow-lift);
