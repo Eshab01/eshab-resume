@@ -286,10 +286,10 @@ html[data-theme="dark"] .icon-moon {
 
 @keyframes drift {
   from {
-    transform: translate(0, 0) scale(1);
+    transform: translate(var(--parallax-x, 0px), var(--parallax-y, 0px)) scale(1);
   }
   to {
-    transform: translate(-46px, 38px) scale(1.08);
+    transform: translate(calc(-46px + var(--parallax-x, 0px)), calc(38px + var(--parallax-y, 0px))) scale(1.08);
   }
 }
 

@@ -163,6 +163,26 @@
     });
   }
 
+  function setupHeroParallax() {
+    var hero = document.querySelector(".hero");
+    var fine = window.matchMedia && window.matchMedia("(pointer: fine)").matches;
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!hero || !fine || reduce) {
+      return;
+    }
+    hero.addEventListener("pointermove", function (event) {
+      var rect = hero.getBoundingClientRect();
+      var x = (event.clientX - rect.left) / rect.width - 0.5;
+      var y = (event.clientY - rect.top) / rect.height - 0.5;
+      hero.style.setProperty("--parallax-x", (x * 26).toFixed(1) + "px");
+      hero.style.setProperty("--parallax-y", (y * 20).toFixed(1) + "px");
+    });
+    hero.addEventListener("pointerleave", function () {
+      hero.style.setProperty("--parallax-x", "0px");
+      hero.style.setProperty("--parallax-y", "0px");
+    });
+  }
+
   function setupYear() {
     var year = document.querySelector("[data-year]");
     if (year) {
@@ -194,5 +214,6 @@
     setupScrollProgress();
     setupBackToTop();
     setupMagneticButtons();
+    setupHeroParallax();
   });
 })();
