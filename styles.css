@@ -1106,6 +1106,15 @@ footer a:hover {
   color: var(--accent-deep);
 }
 
+.footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 18px;
+  width: 100%;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--line);
+}
+
 .reveal {
   opacity: 0;
   transform: translateY(30px);
