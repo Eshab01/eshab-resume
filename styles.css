@@ -1185,6 +1185,10 @@ footer a:hover {
   font-weight: 650;
 }
 
+main:focus {
+  outline: none;
+}
+
 .skip-link:focus {
   left: 0;
   color: #fff;
