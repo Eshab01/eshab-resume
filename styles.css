@@ -4,12 +4,12 @@
   --surface: #fffdf9;
   --ink: #1a211d;
   --ink-soft: #46524b;
-  --muted: #71807a;
+  --muted: #5f6f68;
   --line: #e3dacb;
   --accent: #0e6e63;
   --accent-deep: #0a4f47;
   --accent-soft: #e0efec;
-  --warm: #c96f2e;
+  --warm: #9c531f;
   --shadow: 0 18px 45px rgba(26, 33, 29, 0.09);
   --shadow-lift: 0 26px 60px rgba(26, 33, 29, 0.14);
   --radius: 18px;
@@ -309,7 +309,7 @@ html[data-theme="dark"] .icon-moon {
   height: 420px;
   left: -160px;
   bottom: -240px;
-  background: radial-gradient(circle, rgba(201, 111, 46, 0.16) 0%, transparent 68%);
+  background: radial-gradient(circle, rgba(156, 83, 31, 0.16) 0%, transparent 68%);
   animation: drift 18s ease-in-out infinite alternate-reverse;
 }
 
