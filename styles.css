@@ -765,6 +765,31 @@ section.block.tight {
   max-width: 700px;
 }
 
+.role-bullets {
+  margin-top: 14px;
+  max-width: 700px;
+  list-style: none;
+  display: grid;
+  gap: 9px;
+}
+
+.role-bullets li {
+  position: relative;
+  padding-left: 24px;
+  color: var(--ink-soft);
+}
+
+.role-bullets li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 0.62em;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--warm);
+}
+
 .tag-row {
   display: flex;
   flex-wrap: wrap;
