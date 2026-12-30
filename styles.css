@@ -524,6 +524,29 @@ section.block.tight {
 .section-head {
   margin-bottom: 40px;
   max-width: 680px;
+  position: relative;
+  z-index: 0;
+}
+
+.section-head::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: -26px;
+  right: -190px;
+  width: 210px;
+  height: 110px;
+  background-image: radial-gradient(circle, var(--accent) 1.6px, transparent 1.7px);
+  background-size: 19px 19px;
+  opacity: 0;
+  transition: opacity 0.9s ease 0.25s;
+  mask-image: radial-gradient(ellipse 70% 70% at 50% 50%, black 20%, transparent 75%);
+  -webkit-mask-image: radial-gradient(ellipse 70% 70% at 50% 50%, black 20%, transparent 75%);
+  pointer-events: none;
+}
+
+.section-head.visible::before {
+  opacity: 0.32;
 }
 
 .section-head h2 {
@@ -1392,6 +1415,10 @@ main:focus {
   .section-head,
   .page-head {
     break-after: avoid;
+  }
+
+  .section-head::before {
+    display: none;
   }
 
   .back-to-top,
