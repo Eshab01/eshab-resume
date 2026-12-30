@@ -2,7 +2,7 @@
 
 A backlog of small, meaningful improvements for this resume site. Each item is sized as one commit. A daily routine picks 5 to 10 items, implements them one commit at a time, and ticks them off here.
 
-Status: initial build done (five pages, shared CSS and JS, dark mode, print styles). First daily batch landed 2026-12-27: scroll progress, nav underline, back-to-top, favicon, social meta, Now section, 44px touch targets. Second batch 2026-12-28: hero letters, magnetic buttons, 404 page, scrollbar, typography, contact note, chip pop, focus rings. Third batch 2026-12-29: hero parallax, card tilt, timeline draw, daily tools strip, project lessons, footer sitemap, skip-link focus, print breaks.
+Status: initial build done (five pages, shared CSS and JS, dark mode, print styles). First daily batch landed 2026-12-27: scroll progress, nav underline, back-to-top, favicon, social meta, Now section, 44px touch targets. Second batch 2026-12-28: hero letters, magnetic buttons, 404 page, scrollbar, typography, contact note, chip pop, focus rings. Third batch 2026-12-29: hero parallax, card tilt, timeline draw, daily tools strip, project lessons, footer sitemap, skip-link focus, print breaks. Fourth batch 2026-12-30: counter animation, page transitions, dot texture, FAQ, DYLIT role bullets, availability badge, contrast fixes, small-screen nav.
 
 ## Animations
 
@@ -12,11 +12,11 @@ Status: initial build done (five pages, shared CSS and JS, dark mode, print styl
 - [x] Parallax drift on the hero background blobs following the mouse, gently
 - [x] Animated underline sweep on navigation links
 - [x] Card tilt effect on project cards following the cursor
-- [ ] Counter animation for highlight numbers when they scroll into view
-- [ ] Page transition fade and slide when moving between pages
+- [x] Counter animation for highlight numbers when they scroll into view
+- [x] Page transition fade and slide when moving between pages
 - [x] Timeline line draws itself as the experience page scrolls
 - [x] Skill chips pop in with a spring stagger on the skills page
-- [ ] Subtle grain or dot texture that fades in behind section headings
+- [x] Subtle grain or dot texture that fades in behind section headings
 - [x] Back-to-top button that slides in after scrolling
 
 ## Sections
@@ -27,10 +27,10 @@ Status: initial build done (five pages, shared CSS and JS, dark mode, print styl
 - [ ] Featured project deep-dive page
 - [ ] Timeline of learning milestones, from BCA to DYLIT
 - [x] "Tools I use daily" strip with small inline SVG marks
-- [ ] FAQ section answering common recruiter questions honestly
+- [x] FAQ section answering common recruiter questions honestly
 - [ ] Downloadable one-page PDF resume linked from the contact page
 - [ ] Writing or notes section linking future posts
-- [ ] Availability badge in the hero, updated honestly over time
+- [x] Availability badge in the hero, updated honestly over time
 
 ## Polish
 
@@ -42,13 +42,13 @@ Status: initial build done (five pages, shared CSS and JS, dark mode, print styl
 - [x] Selection colour and scrollbar styling to match the palette
 - [x] Consistent focus-visible rings on cards that are links
 - [x] Typography pass: hyphenation and widow control on long paragraphs
-- [ ] Dark mode colour audit for contrast on every component
-- [ ] Mobile navigation refinement for very small screens
+- [x] Dark mode colour audit for contrast on every component
+- [x] Mobile navigation refinement for very small screens
 
 ## Accessibility
 
 - [x] Skip link verified on every page with keyboard-only testing
-- [ ] Colour contrast audit against WCAG AA, fixes committed per component
+- [x] Colour contrast audit against WCAG AA, fixes committed per component
 - [ ] Screen reader pass: heading order and landmark labels on all pages
 - [ ] Reduced-motion audit: every new animation gets a reduced variant
 - [x] Touch targets at least 44px on all interactive elements
@@ -58,7 +58,7 @@ Status: initial build done (five pages, shared CSS and JS, dark mode, print styl
 
 ## Content
 
-- [ ] Expand DYLIT role with specific, honest responsibility bullets
+- [x] Expand DYLIT role with specific, honest responsibility bullets
 - [x] Add one honest line per project on what it taught me
 - [ ] Projects section refresh as the work evolves
 - [ ] Skills refresh as Kotlin moves from learning to working

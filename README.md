@@ -29,6 +29,8 @@ Then visit localhost port 8000 in your browser.
 
 - Warm off-white and deep teal design, serif display headings with a clean sans body, system font stacks only
 - Animated hero entrance and subtle CSS-only drifting background
+- Page transition fade and slide between pages, counter animation on numeric highlights
+- FAQ on the contact page and an honest availability badge in the hero
 - Scroll-reveal animations via IntersectionObserver, with staggered cards
 - Hover micro-interactions on cards, chips, tags and buttons
 - Dark mode toggle, remembered in localStorage, respecting the system preference first
