@@ -223,6 +223,68 @@
     update();
   }
 
+  function setupCounters() {
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduce || !("IntersectionObserver" in window)) {
+      return;
+    }
+    var counters = [];
+    document.querySelectorAll(".highlight-card .big").forEach(function (el) {
+      var original = el.textContent.trim();
+      if (!/^\d+$/.test(original)) {
+        return;
+      }
+      var target = parseInt(original, 10);
+      var pad = original.length;
+      var shown = document.createElement("span");
+      shown.setAttribute("aria-hidden", "true");
+      shown.textContent = String(0).padStart(pad, "0");
+      var spoken = document.createElement("span");
+      spoken.className = "visually-hidden";
+      spoken.textContent = original;
+      el.textContent = "";
+      el.appendChild(shown);
+      el.appendChild(spoken);
+      counters.push({ shown: shown, target: target, pad: pad });
+    });
+    if (!counters.length) {
+      return;
+    }
+    var observer = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) {
+            return;
+          }
+          observer.unobserve(entry.target);
+          var item = counters.filter(function (c) { return c.shown === entry.target.querySelector("span"); })[0];
+          if (!item) {
+            return;
+          }
+          var start = null;
+          function tick(now) {
+            if (!start) {
+              start = now;
+            }
+            var progress = Math.min(1, (now - start) / 900);
+            var eased = 1 - Math.pow(1 - progress, 3);
+            item.shown.textContent = String(Math.round(item.target * eased)).padStart(item.pad, "0");
+            if (progress < 1) {
+              window.requestAnimationFrame(tick);
+            }
+          }
+          window.requestAnimationFrame(tick);
+        });
+      },
+      { threshold: 0.4 }
+    );
+    document.querySelectorAll(".highlight-card .big").forEach(function (el) {
+      if (el.querySelector("span")) {
+        observer.observe(el);
+      }
+    });
+  }
+
   function setupYear() {
     var year = document.querySelector("[data-year]");
     if (year) {
@@ -257,5 +319,6 @@
     setupHeroParallax();
     setupCardTilt();
     setupTimelineDraw();
+    setupCounters();
   });
 })();
