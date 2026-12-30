@@ -1098,6 +1098,76 @@ html[data-theme="dark"] a.contact-card:hover .icon {
   overflow-wrap: anywhere;
 }
 
+.faq-list {
+  display: grid;
+  gap: 14px;
+  max-width: 760px;
+}
+
+.faq-item {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 6px 26px;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.faq-item:hover,
+.faq-item[open] {
+  border-color: var(--accent);
+  box-shadow: var(--shadow);
+}
+
+.faq-item summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  min-height: 52px;
+  padding: 10px 0;
+  cursor: pointer;
+  list-style: none;
+  font-family: var(--serif);
+  font-size: 1.14rem;
+  font-weight: 700;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::after {
+  content: "+";
+  flex: none;
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--accent-deep);
+  font-family: var(--sans);
+  font-size: 1.15rem;
+  font-weight: 600;
+  transition: transform 0.3s ease, background 0.3s ease, color 0.3s ease;
+}
+
+.faq-item[open] summary::after {
+  transform: rotate(45deg);
+  background: var(--accent);
+  color: #fff;
+}
+
+html[data-theme="dark"] .faq-item[open] summary::after {
+  color: #0b1512;
+}
+
+.faq-item p {
+  padding: 2px 0 20px;
+  color: var(--ink-soft);
+  max-width: 640px;
+}
+
 .contact-note {
   margin-top: 26px;
   text-align: center;
