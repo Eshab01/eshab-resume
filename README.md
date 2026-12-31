@@ -31,6 +31,8 @@ Then visit localhost port 8000 in your browser.
 - Animated hero entrance and subtle CSS-only drifting background
 - Page transition fade and slide between pages, counter animation on numeric highlights
 - FAQ on the contact page and an honest availability badge in the hero
+- Learning milestones timeline on the experience page and a copy-email button on the contact page
+- Live demo link for Night Bazaar Auto Drift on the projects page
 - Scroll-reveal animations via IntersectionObserver, with staggered cards
 - Hover micro-interactions on cards, chips, tags and buttons
 - Dark mode toggle, remembered in localStorage, respecting the system preference first

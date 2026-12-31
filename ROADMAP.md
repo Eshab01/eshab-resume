@@ -2,7 +2,7 @@
 
 A backlog of small, meaningful improvements for this resume site. Each item is sized as one commit. A daily routine picks 5 to 10 items, implements them one commit at a time, and ticks them off here.
 
-Status: initial build done (five pages, shared CSS and JS, dark mode, print styles). First daily batch landed 2026-12-27: scroll progress, nav underline, back-to-top, favicon, social meta, Now section, 44px touch targets. Second batch 2026-12-28: hero letters, magnetic buttons, 404 page, scrollbar, typography, contact note, chip pop, focus rings. Third batch 2026-12-29: hero parallax, card tilt, timeline draw, daily tools strip, project lessons, footer sitemap, skip-link focus, print breaks. Fourth batch 2026-12-30: counter animation, page transitions, dot texture, FAQ, DYLIT role bullets, availability badge, contrast fixes, small-screen nav.
+Status: initial build done (five pages, shared CSS and JS, dark mode, print styles). First daily batch landed 2026-12-27: scroll progress, nav underline, back-to-top, favicon, social meta, Now section, 44px touch targets. Second batch 2026-12-28: hero letters, magnetic buttons, 404 page, scrollbar, typography, contact note, chip pop, focus rings. Third batch 2026-12-29: hero parallax, card tilt, timeline draw, daily tools strip, project lessons, footer sitemap, skip-link focus, print breaks. Fourth batch 2026-12-30: counter animation, page transitions, dot texture, FAQ, DYLIT role bullets, availability badge, contrast fixes, small-screen nav. Fifth batch 2026-12-31: milestones timeline, live game demo card, copy-email button, eyebrow rule animation, screen reader, decorative SVG and reduced-motion passes, FAQ focus ring, theme-color meta.
 
 ## Animations
 
@@ -18,6 +18,10 @@ Status: initial build done (five pages, shared CSS and JS, dark mode, print styl
 - [x] Skill chips pop in with a spring stagger on the skills page
 - [x] Subtle grain or dot texture that fades in behind section headings
 - [x] Back-to-top button that slides in after scrolling
+- [x] Section eyebrow rule grows in as the section reveals
+- [ ] Theme toggle icon crossfades with a gentle spin
+- [ ] FAQ items expand smoothly instead of snapping open
+- [ ] Scroll cue at the foot of the hero on tall screens
 
 ## Sections
 
@@ -25,7 +29,7 @@ Status: initial build done (five pages, shared CSS and JS, dark mode, print styl
 - [ ] Testimonials or kind-words section, only with real quotes and permission
 - [ ] Photo or illustrated avatar block in the hero
 - [ ] Featured project deep-dive page
-- [ ] Timeline of learning milestones, from BCA to DYLIT
+- [x] Timeline of learning milestones, from BCA to DYLIT
 - [x] "Tools I use daily" strip with small inline SVG marks
 - [x] FAQ section answering common recruiter questions honestly
 - [ ] Downloadable one-page PDF resume linked from the contact page
@@ -44,25 +48,29 @@ Status: initial build done (five pages, shared CSS and JS, dark mode, print styl
 - [x] Typography pass: hyphenation and widow control on long paragraphs
 - [x] Dark mode colour audit for contrast on every component
 - [x] Mobile navigation refinement for very small screens
+- [x] theme-color meta so browser chrome matches the palette
+- [ ] Canonical URLs and a sitemap for search engines
+- [ ] Person structured data (JSON-LD) on the home page
+- [x] Copy-email button with copied feedback on the contact page
 
 ## Accessibility
 
 - [x] Skip link verified on every page with keyboard-only testing
 - [x] Colour contrast audit against WCAG AA, fixes committed per component
-- [ ] Screen reader pass: heading order and landmark labels on all pages
-- [ ] Reduced-motion audit: every new animation gets a reduced variant
+- [x] Screen reader pass: heading order and landmark labels on all pages
+- [x] Reduced-motion audit: every new animation gets a reduced variant
 - [x] Touch targets at least 44px on all interactive elements
-- [ ] Alt text and aria-hidden audit for decorative SVGs
-- [ ] Language attribute and meta description review per page
-- [ ] Keyboard focus order check on the contact cards
+- [x] Alt text and aria-hidden audit for decorative SVGs
+- [x] Language attribute and meta description review per page
+- [x] Keyboard focus order check on the contact cards
 
 ## Content
 
 - [x] Expand DYLIT role with specific, honest responsibility bullets
 - [x] Add one honest line per project on what it taught me
-- [ ] Projects section refresh as the work evolves
+- [x] Projects section refresh as the work evolves
 - [ ] Skills refresh as Kotlin moves from learning to working
 - [ ] Education detail: relevant coursework, only what is true
 - [x] Contact page: response-time expectation in plain words
 - [ ] Home intro rewrite once a year, or when the role changes
-- [ ] Add links to live project demos where they exist
+- [x] Add links to live project demos where they exist
