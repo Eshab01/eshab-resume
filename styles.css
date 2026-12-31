@@ -940,6 +940,33 @@ html[data-theme="dark"] .tag:hover {
   font-style: italic;
 }
 
+.project-link-row {
+  margin-top: 16px;
+}
+
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  font-weight: 700;
+  color: var(--accent-deep);
+}
+
+.project-link svg {
+  width: 16px;
+  height: 16px;
+  transition: transform 0.2s ease;
+}
+
+.project-link:hover {
+  color: var(--warm);
+}
+
+.project-link:hover svg {
+  transform: translate(2px, -2px);
+}
+
 .skill-groups {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
