@@ -1275,6 +1275,12 @@ html[data-theme="dark"] a.contact-card:hover .icon {
   font-weight: 700;
 }
 
+.faq-item summary:focus-visible {
+  outline: 3px solid var(--warm);
+  outline-offset: 4px;
+  border-radius: 8px;
+}
+
 .faq-item summary::-webkit-details-marker {
   display: none;
 }
