@@ -1108,6 +1108,43 @@ html[data-theme="dark"] .chip:hover {
   color: var(--ink-soft);
 }
 
+.milestones {
+  list-style: none;
+  display: grid;
+  gap: 0;
+  max-width: 760px;
+}
+
+.milestone {
+  display: grid;
+  grid-template-columns: 96px 1fr;
+  gap: 22px;
+  padding: 24px 0;
+  border-top: 1px solid var(--line);
+}
+
+.milestone:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.milestone-year {
+  font-family: var(--serif);
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1.2;
+}
+
+.milestone h3 {
+  font-size: 1.18rem;
+  margin-bottom: 5px;
+}
+
+.milestone p {
+  color: var(--ink-soft);
+  font-size: 0.99rem;
+}
+
 .contact-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
