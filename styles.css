@@ -1637,6 +1637,36 @@ main:focus {
   ::view-transition-new(root) {
     animation: none;
   }
+
+  .section-head .eyebrow::before {
+    width: 34px;
+  }
+
+  .availability-dot::after,
+  .hero::before,
+  .hero::after,
+  .skill-group.visible .chip {
+    animation: none;
+  }
+
+  .btn:hover,
+  .explore-card:hover,
+  .project-card:hover,
+  .highlight-card:hover,
+  .skill-group:hover,
+  .edu-card:hover,
+  a.contact-card:hover,
+  .copy-email:hover,
+  .back-to-top:hover,
+  .tag:hover,
+  .chip:hover,
+  .tools-strip li:hover {
+    transform: none;
+  }
+
+  .project-card {
+    will-change: auto;
+  }
 }
 
 @media print {
