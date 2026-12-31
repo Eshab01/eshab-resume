@@ -594,6 +594,15 @@ section.block.tight {
   opacity: 0.32;
 }
 
+.section-head .eyebrow::before {
+  width: 0;
+  transition: width 0.7s cubic-bezier(0.22, 0.8, 0.3, 1) 0.15s;
+}
+
+.section-head.visible .eyebrow::before {
+  width: 34px;
+}
+
 .section-head h2 {
   font-size: clamp(2rem, 4.6vw, 2.9rem);
   margin-top: 14px;
