@@ -1,6 +1,16 @@
 # Eshab Sachan, Resume Website
 
-A multi-page personal resume website for Eshab Sachan, Frontend Developer from Kanpur, India. Built with plain HTML, CSS and JavaScript: no build step, no external assets, no external fonts. It works offline and can be hosted on GitHub Pages as-is.
+A multi-page personal resume website for Eshab Sachan, Frontend Developer at DYLIT, based in Kanpur, India. Built with plain HTML, CSS and JavaScript: no build step, no external assets, no external fonts. It works offline and can be hosted on GitHub Pages as-is.
+
+## About
+
+I build interfaces people actually enjoy using, with a soft spot for clean design, dark mode done right, and small details most people scroll past.
+
+BCA graduate from Chandigarh University (2026). Before frontend, I worked in customer and product support, which taught me how real users struggle with software. That still shapes how I build: usability first, always from the viewer's side of the screen.
+
+I work with React, TypeScript, Next.js, Tailwind CSS, Vite, Figma, SQL, Python and C++. Recent builds include Night Bazaar Auto Drift, Katha Sagara and Codeflix. Currently I ship UI for a live content platform, learn Kotlin, explore local AI models for privacy-first software, and build games on the side.
+
+Main portfolio: https://eshabsden.vercel.app
 
 ## Pages
 
@@ -8,7 +18,7 @@ A multi-page personal resume website for Eshab Sachan, Frontend Developer from K
 - `experience.html`: roles at DYLIT, Teleperformance and WNS Global Services, plus education
 - `projects.html`: side projects, from Codeflix to Katha Sagara
 - `skills.html`: frontend toolkit, languages, workflow, and support strengths
-- `contact.html`: email, GitHub, and location
+- `contact.html`: main portfolio, email, GitHub, and location
 
 Shared across every page:
 
@@ -41,8 +51,8 @@ Then visit localhost port 8000 in your browser.
 - Accessible: skip link, focus states, aria labels, `prefers-reduced-motion` respected
 - Fully responsive, down to small phones
 
-## This repo improves daily
+## About this site
 
-This site is a living resume. It gets a small set of meaningful improvements every day: new animations, new sections, polish, accessibility fixes and content updates, each as its own commit. The backlog lives in [ROADMAP.md](ROADMAP.md), sized so a daily routine can pick 5 to 10 items at a time.
+This is a text-first living resume. The main portfolio is [eshabsden](https://eshabsden.vercel.app); this site stays as the detailed resume companion and gets occasional content and polish updates. The backlog lives in [ROADMAP.md](ROADMAP.md).
 
 Contact: eshabsa@gmail.com, github.com/Eshab01

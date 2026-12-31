@@ -1,8 +1,8 @@
 # Roadmap
 
-A backlog of small, meaningful improvements for this resume site. Each item is sized as one commit. A daily routine picks 5 to 10 items, implements them one commit at a time, and ticks them off here.
+A backlog of small, meaningful improvements for this resume site. Each item is sized as one commit. Updates are occasional now that eshabsden is the main portfolio.
 
-Status: initial build done (five pages, shared CSS and JS, dark mode, print styles). First daily batch landed 2026-12-27: scroll progress, nav underline, back-to-top, favicon, social meta, Now section, 44px touch targets. Second batch 2026-12-28: hero letters, magnetic buttons, 404 page, scrollbar, typography, contact note, chip pop, focus rings. Third batch 2026-12-29: hero parallax, card tilt, timeline draw, daily tools strip, project lessons, footer sitemap, skip-link focus, print breaks. Fourth batch 2026-12-30: counter animation, page transitions, dot texture, FAQ, DYLIT role bullets, availability badge, contrast fixes, small-screen nav. Fifth batch 2026-12-31: milestones timeline, live game demo card, copy-email button, eyebrow rule animation, screen reader, decorative SVG and reduced-motion passes, FAQ focus ring, theme-color meta.
+Status: initial build done (five pages, shared CSS and JS, dark mode, print styles). First daily batch landed 2026-12-27: scroll progress, nav underline, back-to-top, favicon, social meta, Now section, 44px touch targets. Second batch 2026-12-28: hero letters, magnetic buttons, 404 page, scrollbar, typography, contact note, chip pop, focus rings. Third batch 2026-12-29: hero parallax, card tilt, timeline draw, daily tools strip, project lessons, footer sitemap, skip-link focus, print breaks. Fourth batch 2026-12-30: counter animation, page transitions, dot texture, FAQ, DYLIT role bullets, availability badge, contrast fixes, small-screen nav. Fifth batch 2026-12-31: milestones timeline, live game demo card, copy-email button, eyebrow rule animation, screen reader, decorative SVG and reduced-motion passes, FAQ focus ring, theme-color meta. One-time about refresh 2026-12-31: new about content across home, skills, contact and README, main portfolio linked.
 
 ## Animations
 
@@ -27,7 +27,6 @@ Status: initial build done (five pages, shared CSS and JS, dark mode, print styl
 
 - [x] "Now" section on the home page: what I am building this month
 - [ ] Testimonials or kind-words section, only with real quotes and permission
-- [ ] Photo or illustrated avatar block in the hero
 - [ ] Featured project deep-dive page
 - [x] Timeline of learning milestones, from BCA to DYLIT
 - [x] "Tools I use daily" strip with small inline SVG marks
@@ -72,5 +71,5 @@ Status: initial build done (five pages, shared CSS and JS, dark mode, print styl
 - [ ] Skills refresh as Kotlin moves from learning to working
 - [ ] Education detail: relevant coursework, only what is true
 - [x] Contact page: response-time expectation in plain words
-- [ ] Home intro rewrite once a year, or when the role changes
+- [x] Home intro rewrite once a year, or when the role changes
 - [x] Add links to live project demos where they exist
