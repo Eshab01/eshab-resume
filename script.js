@@ -285,6 +285,57 @@
     });
   }
 
+  function setupCopyEmail() {
+    var button = document.querySelector("[data-copy-email]");
+    if (!button) {
+      return;
+    }
+    var label = button.querySelector("[data-copy-label]");
+    var status = document.querySelector("[data-copy-status]");
+    var address = button.getAttribute("data-copy-email");
+    var timer = null;
+    function done(ok) {
+      button.classList.toggle("copied", ok);
+      if (label) {
+        label.textContent = ok ? "Copied" : "Copy my email address";
+      }
+      if (status) {
+        status.textContent = ok ? address + " is on your clipboard." : "Copy did not work here, the address is " + address + ".";
+      }
+      window.clearTimeout(timer);
+      timer = window.setTimeout(function () {
+        button.classList.remove("copied");
+        if (label) {
+          label.textContent = "Copy my email address";
+        }
+        if (status) {
+          status.textContent = "";
+        }
+      }, 3200);
+    }
+    button.addEventListener("click", function () {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(address).then(function () { done(true); }, function () { done(false); });
+        return;
+      }
+      var field = document.createElement("textarea");
+      field.value = address;
+      field.setAttribute("readonly", "");
+      field.style.position = "absolute";
+      field.style.left = "-9999px";
+      document.body.appendChild(field);
+      field.select();
+      var ok = false;
+      try {
+        ok = document.execCommand("copy");
+      } catch (error) {
+        ok = false;
+      }
+      document.body.removeChild(field);
+      done(ok);
+    });
+  }
+
   function setupYear() {
     var year = document.querySelector("[data-year]");
     if (year) {
@@ -320,5 +371,6 @@
     setupCardTilt();
     setupTimelineDraw();
     setupCounters();
+    setupCopyEmail();
   });
 })();
